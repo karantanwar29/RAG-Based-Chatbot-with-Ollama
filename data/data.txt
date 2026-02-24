@@ -1,0 +1,11 @@
+LangChain is a framework for developing applications powered by language models.
+
+Ollama allows users to run large language models locally on their machines.
+
+Chroma is a vector database used for storing embeddings and performing similarity search.
+
+RAG stands for Retrieval-Augmented Generation.
+
+Hi my name is karan Tanwar . 
+
+and i did my b.tech from Dr. apj Abdul Kalam University.
